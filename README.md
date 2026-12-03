@@ -29,9 +29,6 @@
 ---
 
 
-
-
-**Submission Date:** June 15, 2026  
 **GitHub:** [RAG Forge Repository](https://github.com/Shankar2027/RAG-Forge-Enterprise-Retrieval-AI-with-intelligent-Re-Ranking)  
 **Contact:** mopurshankareddy@gmail.com 
 
