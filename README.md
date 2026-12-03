@@ -28,14 +28,7 @@
 
 ---
 
-## 👥 Team Details
 
-**Built by Team "eagle eye" for OSC AI BUILD 1.0**
-
-*   **Mopur Shankar Reddy** (Lead Developer/Repo Manager) – Full-Stack Development, Document parsing, RAG pipeline, API design
-*   **Mounika D G** – DevOps & Deployment, Docker, docker-compose, production setup
-*   **Spoorthi Kalakappa Dyampur** –  Frontend Engineering, React UI, real-time streaming, chart visualization 
-*   **Mahitha Reddy** – Research & Testing, Confidence calibration tuning, benchmark performance
 
 
 **Submission Date:** June 15, 2026  
